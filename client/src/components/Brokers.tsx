@@ -40,17 +40,6 @@ const brokers = [
     ],
     href: "https://vigco.co/la-com-inv/bbfxai",
   },
-  {
-    name: "XS",
-    badge: "NEW PARTNER",
-    badgeColor: "bg-emerald/20 text-emerald",
-    desc: "Multi-asset broker with MetaTrader 4 and 5 and full Expert Advisor support. Open your XS account through our partner link to qualify for the free gold EA.",
-    specs: [
-      { label: "Platform", value: "MT4 / MT5" },
-      { label: "Algo Trading", value: "Supported" },
-    ],
-    href: "https://my.xs.com/links/go/5382",
-  },
 ];
 
 export default function Brokers() {
@@ -77,7 +66,7 @@ export default function Brokers() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {brokers.map((broker, i) => (
             <motion.div
               key={broker.name}
