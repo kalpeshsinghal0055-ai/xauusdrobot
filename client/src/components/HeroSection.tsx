@@ -46,7 +46,7 @@ export default function HeroSection() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-bold leading-[0.95] mb-6"
           >
-            <span className="text-foreground">The #1 Free</span>
+            <span className="text-foreground">Free XAUUSD</span>
             <br />
             <span className="gold-shimmer">Gold Trading</span>
             <br />
@@ -143,6 +143,10 @@ export default function HeroSection() {
               @BBFx_Ai on Telegram
             </a>
           </motion.p>
+          <p className="mt-3 text-xs text-muted-foreground/80 max-w-xl">
+            The EA is free because we earn a commission from the partner broker. Trading gold
+            with leverage carries a high risk of loss; past results do not guarantee future returns.
+          </p>
         </div>
       </div>
 

@@ -5,7 +5,7 @@ const brokers = [
     name: "Markets4you",
     badge: "TOP PICK",
     badgeColor: "bg-gold/20 text-gold",
-    desc: "Flexible account types with low spreads on XAUUSD. Regulated, fast withdrawals, and full MT4/MT5 support. Our #1 recommended broker for running the free gold Expert Advisor.",
+    desc: "Flexible account types with low spreads on XAUUSD. Regulated, fast withdrawals, and full MT4/MT5 support. Our top recommended broker for running the free gold Expert Advisor.",
     specs: [
       { label: "XAUUSD Spread", value: "From 0.2 pips" },
       { label: "Min Deposit", value: "$50" },
@@ -58,7 +58,7 @@ export default function Brokers() {
           <h2 className="font-serif text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-6">
             Open via Affiliate and Get
             <br />
-            <span className="text-gold/80">Free Algo Instantly</span>
+            <span className="text-gold/80">Free Algo Within 24 Hours</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-3xl mx-auto">
             Our MT5 Expert Advisors are free when you open a live account through our broker

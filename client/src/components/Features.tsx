@@ -59,11 +59,11 @@ export default function Features() {
           <h2 className="font-serif text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-6">
             Why Our Gold Algo
             <br />
-            <span className="text-gold/80">Outperforms Manual Trading</span>
+            <span className="text-gold/80">Removes Emotion From Trading</span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Every component of our XAUUSD Expert Advisor is engineered for institutional-grade
-            gold algo trading on MT5.
+            Every component of our XAUUSD Expert Advisor is built for rule-based,
+            disciplined gold algo trading on MT5.
           </p>
         </motion.div>
 

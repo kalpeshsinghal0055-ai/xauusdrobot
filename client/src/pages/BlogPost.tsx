@@ -52,7 +52,7 @@ function Post2() {
         <h2 className="font-serif text-xl lg:text-2xl font-bold text-foreground mt-10 mb-4 pb-3 border-b border-border/30">The BBFxAi Strategy: A Non-Martingale Expert Advisor</h2>
         <p>Unlike many gold robots, the BBFxAi Expert Advisor (EA) runs a <strong className="text-foreground">non-martingale, non-grid, trend-following algorithm</strong> — it never doubles down on losing trades, which keeps drawdowns controlled and account risk transparent.</p>
         <div className="my-6 pl-5 border-l-2 border-gold bg-gold/5 py-4 pr-4 rounded-r-lg italic text-sm">
-          "Our mission is to provide retail traders with institutional-grade tools, perfectly tuned to XAUUSD liquidity and volatility patterns."
+          "Our mission is to give retail traders disciplined, rule-based tools, tuned to XAUUSD liquidity and volatility patterns."
           <div className="mt-2 not-italic text-xs text-gold font-semibold">— BBFxAi Development Team</div>
         </div>
       </div>

@@ -1,34 +1,4 @@
-import { m as motion, useInView } from "framer-motion";
-import { useRef, useState, useEffect } from "react";
-
-function AnimatedCounter({ end, suffix = "", duration = 2000 }: { end: number; suffix?: string; duration?: number }) {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true });
-
-  useEffect(() => {
-    if (!inView) return;
-    let start = 0;
-    const increment = end / (duration / 16);
-    const timer = setInterval(() => {
-      start += increment;
-      if (start >= end) {
-        setCount(end);
-        clearInterval(timer);
-      } else {
-        setCount(Math.floor(start));
-      }
-    }, 16);
-    return () => clearInterval(timer);
-  }, [inView, end, duration]);
-
-  return (
-    <span ref={ref} className="tabular-nums">
-      {count.toLocaleString()}{suffix}
-    </span>
-  );
-}
-
+import { m as motion } from "framer-motion";
 const stats = [
   { value: 2, suffix: "", label: "Platforms — MT4 & MT5" },
   { value: 24, suffix: "/5", label: "Auto Trading" },
@@ -51,7 +21,7 @@ export default function StatsBar() {
               className="text-center px-4"
             >
               <div className="font-serif text-3xl lg:text-4xl font-bold text-gold mb-1">
-                <AnimatedCounter end={stat.value} suffix={stat.suffix} />
+                <span className="tabular-nums">{stat.value.toLocaleString()}{stat.suffix}</span>
               </div>
               <div className="text-sm text-muted-foreground uppercase tracking-wider font-medium">
                 {stat.label}

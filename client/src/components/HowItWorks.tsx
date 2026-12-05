@@ -18,7 +18,7 @@ const steps = [
   {
     num: "03",
     icon: "🤖",
-    title: "Let the Algo Trade 24/7",
+    title: "Let the Algo Trade 24/5",
     desc: "Your MT5 gold algo runs automatically — scanning XAUUSD for high-probability setups, executing trades, managing risk, and compounding profits. You just monitor performance.",
     cta: { label: "JOIN LIVE SIGNALS →", href: "https://t.me/xauusdrobot_bot?start=support" },
   },
