@@ -8,7 +8,7 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# AI crawlers explicitly welcome (GEO)
+# Answer engines and AI assistants may read and cite this site
 User-agent: GPTBot
 Allow: /
 
