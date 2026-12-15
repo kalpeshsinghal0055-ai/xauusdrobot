@@ -177,7 +177,7 @@ export default function BlogPost() {
         <div className="flex-1 flex flex-col items-center justify-center text-center py-32">
           <div className="text-5xl mb-4">📄</div>
           <h1 className="font-serif text-2xl text-foreground mb-3">Post not found</h1>
-          <Link href="/blog"><span className="text-gold hover:underline cursor-pointer text-sm">← Back to Blog</span></Link>
+          <Link href="/blog/"><span className="text-gold hover:underline cursor-pointer text-sm">← Back to Blog</span></Link>
         </div>
         <Footer />
       </div>
@@ -190,7 +190,7 @@ export default function BlogPost() {
       <main className="pt-24 pb-24">
         <div className="container max-w-3xl py-12 lg:py-16">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-            <Link href="/blog"><span className="text-xs text-muted-foreground hover:text-gold cursor-pointer mb-6 inline-block">← Back to Blog</span></Link>
+            <Link href="/blog/"><span className="text-xs text-muted-foreground hover:text-gold cursor-pointer mb-6 inline-block">← Back to Blog</span></Link>
             <span className="inline-block px-3 py-1 text-[10px] font-bold text-gold bg-gold/10 border border-gold/15 rounded-full uppercase tracking-wider mb-5">{meta.category}</span>
             <h1 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground leading-tight mb-5">{meta.title}</h1>
             <div className="flex flex-wrap gap-4 text-xs text-muted-foreground">

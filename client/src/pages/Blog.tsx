@@ -598,7 +598,7 @@ export default function Blog() {
                   return (
                     <li key={post.slug}>
                       <a
-                        href={`/blog/${post.slug}${(post as any).ext ? "/" : ""}`}
+                        href={`/blog/${post.slug}/`}
                         className="group grid grid-cols-[2.5rem_1fr] sm:grid-cols-[2.75rem_1fr_auto] gap-x-4 gap-y-1 items-baseline py-5 hover:bg-card/40 transition-colors -mx-3 px-3 rounded"
                       >
                         <span className="font-mono text-xs text-muted-foreground/60 group-hover:text-gold transition-colors tabular-nums">

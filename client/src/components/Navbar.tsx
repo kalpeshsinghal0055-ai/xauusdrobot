@@ -8,7 +8,7 @@ const navLinks = [
   { href: "/#features", label: "Features" },
   { href: "/#bots", label: "Free Algos" },
   { href: "/#brokers", label: "Brokers" },
-  { href: "/blog", label: "Blog", internal: true },
+  { href: "/blog/", label: "Blog", internal: true },
   { href: "/tools/", label: "Tools" },
   { href: "/#faq", label: "FAQ" },
   { href: "https://t.me/xauusdrobot_bot?start=support", label: "Telegram", external: true },
